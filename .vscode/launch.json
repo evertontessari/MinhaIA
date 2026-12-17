@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "MinhaIA: interface (Python 3.12 OCR)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}\\interface.py",
+            "python": "${workspaceFolder}\\.venv312\\Scripts\\python.exe",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}

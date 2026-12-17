@@ -1,0 +1,16 @@
+{
+  "tempo_inatividade_segundos": 60,
+  "blacklist_processos": [
+    "1password.exe",
+    "bitwarden.exe",
+    "keepass.exe",
+    "keepassxc.exe"
+  ],
+  "blacklist_palavras_titulo": [
+    "Banco",
+    "WhatsApp",
+    "Anônima",
+    "Senha"
+  ],
+  "ativar_ocr": false
+}

@@ -1,0 +1,4 @@
+-r requirements.txt
+mss>=9.0
+numpy>=1.26
+rapidocr-onnxruntime>=1.2.3,<1.3

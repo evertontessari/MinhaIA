@@ -1,0 +1,12 @@
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+
+config.json
+atividades.db*
+monitor.log*
+resumo_diario.md
+manuais/
+
+*.json.tmp
